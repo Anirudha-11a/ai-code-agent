@@ -1,0 +1,67 @@
+
+package.json
+{
+  "name": "ai-code-agent",
+  "displayName": "AI Code Agent",
+  "description": "An AI coding assistant powered by Gemini",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onCommand:aiAgent.openChat"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiAgent.openChat",
+        "title": "Open AI Code Agent"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc",
+    "vscode:prepublish": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/vscode": "^1.80.0",
+    "axios": "^1.10.0",
+    "typescript": "^5.2.0"
+  }
+}
+
+
+{
+  "name": "ai-code-agent",
+  "displayName": "AI Code Agent",
+  "description": "Fixes code errors using AI by reading terminal output",
+  "version": "0.0.1",
+  "publisher": "anirudh",
+  "main": "./out/extension.js",
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc",
+    "watch": "tsc -watch -p ."
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiCodeFixer.helloWorld",
+        "title": "AI: Hello World"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.70.0",
+    "typescript": "^5.0.0"
+  }
+}

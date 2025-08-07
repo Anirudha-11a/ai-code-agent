@@ -1,0 +1,32 @@
+{
+  "name": "ai-code-agent",
+  "displayName": "AI Code Agent",
+  "description": "An AI coding assistant powered by Gemini",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onCommand:aiAgent.openChat"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiAgent.openChat",
+        "title": "Open AI Code Agent"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc",
+    "vscode:prepublish": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/node": "^24.1.0",
+    "@types/vscode": "^1.80.0",
+    "axios": "^1.10.0",
+    "typescript": "^5.2.0"
+  }
+}

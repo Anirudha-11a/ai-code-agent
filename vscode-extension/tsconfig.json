@@ -1,0 +1,31 @@
+// {
+//   "compilerOptions": {
+//     "target": "ES2022",
+//     "lib": ["ES2022", "DOM"],  // 👈 add "DOM" here
+//     "module": "commonjs",
+//     "outDir": "out",
+//     "rootDir": "src",
+//     "strict": true,
+//     "esModuleInterop": true
+//   },
+//   "include": ["src"]
+// }
+
+
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "commonjs",
+    "outDir": "out",
+    "rootDir": "src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node"
+  },
+  "include": ["src"]
+}
+
+
+

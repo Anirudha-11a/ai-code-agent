@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+  <h2>AI Code Agent</h2>
+  <textarea id="prompt" rows="6" style="width: 100%;"></textarea><br/>
+  <button onclick="send('suggest')">Suggest</button>
+  <button onclick="send('build')">Build Project</button>
+  <pre id="response" style="white-space: pre-wrap; background: #f3f3f3; padding: 10px;"></pre>
+
+  <script>
+    const vscode = acquireVsCodeApi();
+    function send(command) {
+      const prompt = document.getElementById('prompt').value;
+      vscode.postMessage({ command, prompt });
+    }
+
+    window.addEventListener('message', event => {
+      document.getElementById('response').textContent = event.data.reply;
+    });
+  </script>
+</body>
+</html>
